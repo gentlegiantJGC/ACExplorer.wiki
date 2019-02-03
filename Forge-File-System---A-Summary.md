@@ -4,18 +4,18 @@ For developers wanting more details on how a forge file is stored see the TBotR 
 
 Once the forge file has been unpacked (this program does that for you) the forge file can be represented as follows
 
-*.forge
-*    datafile
-*        file
-*        file
-*        file
-*        ...
-*    datafile
-*        file
-*        file
-*        file
-*        ...
-*    ...
+* .forge
+*     datafile
+*         file
+*         file
+*         file
+*         ...
+*     datafile
+*         file
+*         file
+*         file
+*         ...
+*     ...
 
 A datafile will be called a name (usually giving a clue what it contains) and will contain more files. One of these files will have the same name as the datafile.
 
